@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mudassar Aslam 👋
 
-<!--
-**mudassarlahori001-svg/mudassarlahori001-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about programming, software development, and technology.
+
+### 🚀 About Me
+- 🎓 Software Engineering Student
+- 🌱 Currently learning Python
+- 💻 Interested in Web Development
+- 🎯 Goal: Become a Professional Software Developer
+- 📚 Always learning new technologies
+
+### 🛠️ Skills I'm Learning
+- Python
+- HTML
+- CSS
+- JavaScript
+
+### 🎯 My Goals
+- Master Programming Fundamentals
+- Build Real-World Projects
+- Learn Frontend & Backend Development
+- Become a Professional Software Developer
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/mudassarlahori001-svg
+
+⭐ Thanks for visiting my profile!
